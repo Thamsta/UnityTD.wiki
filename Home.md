@@ -19,7 +19,7 @@ Predeterminiertes Wellenverhalten
 ## Milestone:
 
 Neue Türme
-	2
+	>2
 Neue Gegner
 	Bossgegner
 	Gegner der immer schneller wird mit Lebensverlust
