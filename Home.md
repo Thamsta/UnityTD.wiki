@@ -21,9 +21,9 @@ Predeterminiertes Wellenverhalten
 Neue Türme  
 2
 
-Neue Gegner
+Neue Gegner  
 Bossgegner
 Gegner der immer schneller wird mit Lebensverlust
 
-Wellenverhalten
+Wellenverhalten  
 Einzelne Wellen konfigurierbar
