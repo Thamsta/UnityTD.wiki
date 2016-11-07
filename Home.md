@@ -2,17 +2,19 @@
 
 ### Rami:  
 
-*-Pech-Tower 
+Pech-Tower 
  
 ### Sven: 
 
-*-Squad-goals nach Git bringen
-*-Neue Gegner!
-*-Bullet-Behavior Erben schön machen
+Squad-goals nach Git bringen  
+
+Neue Gegner!  
+
+Bullet-Behavior Erben schön machen  
 
 ### Chrono: 
 
-*-Predeterminiertes Wellenverhalten  
+Predeterminiertes Wellenverhalten  
 
 
 
