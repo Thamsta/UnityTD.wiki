@@ -1,12 +1,16 @@
 # KLARE ZIELE BIS NÄCHSTEN MONTAG (14.11.16):  
 
 ### Rami:  
+
 Pech-Tower  
 ### Sven: 
+
 Squad-goals nach Git bringen
 Neue Gegner!
 Bullet-Behavior Erben schön machen
-### Chrono: Predeterminiertes Wellenverhalten  
+### Chrono: 
+
+Predeterminiertes Wellenverhalten  
 
 
 
