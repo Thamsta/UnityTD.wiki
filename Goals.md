@@ -6,9 +6,9 @@ Pech-Tower
  
 ### Sven: 
 
-Squad-goals nach Git bringen
-Neue Gegner!
-Bullet-Behavior Erben schön machen
+Squad-goals nach Git bringen  
+Neue Gegner!  
+Bullet-Behavior Erben schön machen  
 
 ### Chrono: 
 
@@ -22,7 +22,7 @@ Predeterminiertes Wellenverhalten
 2
 
 ###Neue Gegner  
-Bossgegner
+Bossgegner  
 Gegner der immer schneller wird mit Lebensverlust
 
 ###Wellenverhalten  
