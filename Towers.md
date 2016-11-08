@@ -1,11 +1,11 @@
 ## Towers:
 
-# Basic Mage Tower
+### Basic Mage Tower
 
-# Bomb Tower
+### Bomb Tower
 
-# Oil Tower
+### Oil Tower
 
-# Freeze Tower
+### Freeze Tower
 
-# Polymorph Tower
+### Polymorph Tower
