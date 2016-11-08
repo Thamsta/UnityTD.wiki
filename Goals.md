@@ -27,3 +27,7 @@ Gegner der immer schneller wird mit Lebensverlust
 
 ###Wellenverhalten  
 Einzelne Wellen konfigurierbar
+
+## Was sonst noch so ansteht:
+
+###Gui-Update
