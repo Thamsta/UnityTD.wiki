@@ -8,7 +8,7 @@ Pech-Tower
 
 Squad-goals nach Git bringen  
 Neue Gegner!  
-Bullet-Behavior Erben schön machen  
+**Bullet-Behavior Erben schön machen**  
 
 ### Chrono: 
 
