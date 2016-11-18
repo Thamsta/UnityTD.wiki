@@ -1,4 +1,4 @@
 ## Types of enemies:
 
-## Enemy abilites:
+### Enemy abilites:
 
