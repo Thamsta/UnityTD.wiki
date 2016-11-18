@@ -2,5 +2,3 @@
 
 ## Enemy abilites:
 
-*test  
-*test2
