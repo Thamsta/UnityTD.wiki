@@ -1,9 +1,9 @@
 ## Towers:
 
 ### Basic Mage Tower
-Single target
-Attackspeed +++++
-Damage +++
+Single target   
+Attackspeed +++++   
+Damage +++   
 
 ### Bomb Tower
 AOE
