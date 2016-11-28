@@ -5,8 +5,7 @@
 Pech-Tower 
  
 ### Sven: 
- 
-Gegnerfähigkeiten
+
 
 ### Chrono: 
 
@@ -21,7 +20,7 @@ Predeterminiertes Wellenverhalten
 
 ###Neue Gegner  
 Bossgegner  
-Gegner der immer schneller wird mit Lebensverlust
+Gegner der immer schneller wird mit Lebensverlust - Check!
 
 ###Wellenverhalten  
 Einzelne Wellen konfigurierbar
