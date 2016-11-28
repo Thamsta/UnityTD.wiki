@@ -25,6 +25,6 @@ _Gegner der immer schneller wird mit Lebensverlust_ - Check!
 ###Wellenverhalten  
 Einzelne Wellen konfigurierbar
 
-## Was sonst noch so ansteht:
+# Was sonst noch so ansteht:
 
 ###Gui-Update
