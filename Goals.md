@@ -20,7 +20,7 @@ Predeterminiertes Wellenverhalten
 
 ###Neue Gegner  
 Bossgegner  
-Gegner der immer schneller wird mit Lebensverlust - Check!
+_Gegner der immer schneller wird mit Lebensverlust_ - Check!
 
 ###Wellenverhalten  
 Einzelne Wellen konfigurierbar
