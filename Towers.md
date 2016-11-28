@@ -15,7 +15,7 @@ _AOE_
 Attackspeed ++   
 Damage   
 Slow +++   
-Creates a field that slows enemies. Can be ignited to deal damage to all enemies on the field.
+Creates a field that slows enemies. Can be ignited by other turrets to deal damage to all enemies on the field.
 
 ### Freeze Tower
 _AOE_   
