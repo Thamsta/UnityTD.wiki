@@ -1,5 +1,3 @@
-## Towers:
-
 ### Basic Mage Tower
 _Single target_   
 Attackspeed +++++   
