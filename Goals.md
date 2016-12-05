@@ -16,7 +16,7 @@ Predeterminiertes Wellenverhalten
 # Milestone:
 
 ###Neue Türme  
-2
+2 _1/2_
 
 ###Neue Gegner  
 Bossgegner  
