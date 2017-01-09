@@ -28,3 +28,4 @@ Einzelne Wellen konfigurierbar
 # Was sonst noch so ansteht:
 
 ###Gui-Update
+#Turmschaden je Level einstellbar
