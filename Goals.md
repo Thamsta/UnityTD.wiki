@@ -28,4 +28,3 @@ Einzelne Wellen konfigurierbar
 # Was sonst noch so ansteht:
 
 ###Gui-Update
-###mehr Einstellungsmöglichkeiten für Turmlevel (Schaden, Radius etc)
